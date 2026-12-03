@@ -8,40 +8,55 @@
 </head>
 <body>
   
-  <!-- Page Login -->
-  <div class="login-container" id="loginPage">
-    <div class="login-box">
-      <h1>Selamat Datang</h1>
-      <p>Silahkan login ke akun anda</p>
+  <!-- Halaman Login -->
+  <div class="container" id="loginPage">
+    <h1>Login</h1>
+    <p>Silahkan masuk ke akun anda</p>
 
-      <form id="loginForm">
-        
-        <div class="input-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" placeholder="Masukkan email" required="required">
-        </div>
+    <form id="loginForm">
+      <input type="email" id="loginEmail" placeholder="Email" required="">
+      <input type="password" id="loginPassword" placeholder="Passwword" required="">
+      <button type="submit">Login</button>
+    </form>
 
-        <div class="input-group">
-          <label for="password">Password</label>
-          <div class="password-wrapper">
-            <input type="password" id="password" placeholder="Masukkan password" required="required">
-            <button type="button" id="togglePassword">Lihat</button>
-          </div>
-        </div>
+    <p id="loginMessage"></p>
 
-        <button type="submit" class="login-button">Login</button>
+    <p>Belum punya akun?
+      <a href="#" id="showRegister">Daftar</a>
+    </p>
 
-        <p id="message"></p>
-      </form>
-    </div>
   </div>
 
-  <!-- Page Dashboard -->
-  <div class="dashboard" id="dashboardPage" hidden>
-    <h1>Login Berhasil</h1>
-    <p>Selamat datang di dashboard website.</p>
-    <button id="logoutButton">Logut</button>
+  <!-- Halaman Register -->
+  <div class="container" id="registerPage" hidden>
+    <h1>Registrasi</h1>
+    <p>Buat akun baru anda</p>
+
+    <form id="registerForm">
+      <input type="text" id="registerName" placeholder="Nama Lengkap" required="">
+      <input type="email" id="registerEmail" placeholder="Email" required="">
+      <input type="password" id="registerPassword" placeholder="Password minimal 6 karakter" minlength="6" required="">
+      <button type="submit">Daftar</button>
+    </form>
+
+    <p id="registerMessage"></p>
+
+    <p>Sudah punya akun?
+      <a href="#" id="showLogin">Login</a>
+    </p>
+
   </div>
+
+  <!-- Halaman Dashboard -->
+  <div class="container dashboard" id="dashboardPage" hidden>
+    <h1>Dashboard</h1>
+
+    <h2 id="welcomeUser"></h2>
+    <p>Selamat datang di website kami!</p>
+
+    <button id="logoutButton">Logout</button>
+  </div>
+  
 
   <script src="script.js"></script>
 </body>
